@@ -1,0 +1,8 @@
+^/README\.md
+^/\.git
+^/\.gitignore
+^/\.stowrc
+^/\.stow-local-ignore
+^/bootstrap\.sh
+^/LICENSE
+\.DS_Store
